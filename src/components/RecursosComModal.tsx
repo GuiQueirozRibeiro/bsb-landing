@@ -35,14 +35,14 @@ const RECURSOS_DATA: RecursoDetalhe[] = [
     icon: Wrench,
     tag: "Norma Técnica",
     norma: "ABNT NBR 5674",
-    title: "Plano de Manutenção Preventiva",
+    title: "Plano de manutenção preventiva",
     resumo:
       "Controle contínuo do ciclo de vida das instalações do edifício com rotinas diárias, semanais, mensais e anuais.",
     detalheCompleto:
       "A NBR 5674 estabelece os requisitos para o sistema de gestão de manutenção predial. O SGP Condomínios programa automaticamente as inspeções de bombas d'água, grupo gerador, para-raios (SPDA), impermeabilizações e elevadores, alertando o síndico antes do vencimento.",
     beneficios: [
       "Histórico técnico auditável em caso de sinistros ou fiscalização",
-      "Redução de até 35% nos custos com reparos emergenciais",
+      "Menos gasto com conserto de emergência",
       "Garantia de atendimento às exigências das seguradoras",
       "Checklists operacionais com fotos e assinaturas digitais",
     ],
@@ -52,8 +52,8 @@ const RECURSOS_DATA: RecursoDetalhe[] = [
     id: "cotacoes",
     icon: FileSpreadsheet,
     tag: "Governança",
-    norma: "Auditoria & Compliance",
-    title: "Comparador com 3 Cotações",
+    norma: "Governança",
+    title: "Três orçamentos lado a lado",
     resumo:
       "Bloqueio automático contra aprovação de obras ou serviços sem no mínimo três orçamentos comparados lado a lado.",
     detalheCompleto:
@@ -70,15 +70,15 @@ const RECURSOS_DATA: RecursoDetalhe[] = [
     id: "laudos",
     icon: Camera,
     tag: "Engenharia Legal",
-    norma: "Perícias & ART",
-    title: "Laudo Fotográfico Antes & Depois",
+    norma: "Laudos com ART",
+    title: "Laudo com fotos de antes e depois",
     resumo:
       "Inspeções prediais com registro de patologias, fotos comparativas e emissão de laudo conclusivo com ART.",
     detalheCompleto:
       "Cada vistoria realizada pela BSB Engenharia gera um laudo fotográfico em alta resolução. O documento confronta o estado anterior e a recuperação executada, acompanhado da Anotação de Responsabilidade Técnica (ART) oficial emitida junto ao CREA-DF.",
     beneficios: [
-      "Comprovação visual irrefutável do serviço executado",
-      "Validade jurídica plena perante o Poder Judiciário e seguradoras",
+      "Fotos que comprovam o serviço executado",
+      "Documento aceito por seguradoras e na Justiça",
       "Layout padronizado pronto para apresentação em assembleia",
       "Download em PDF ou impressão em formato A4 institucional",
     ],
@@ -89,7 +89,7 @@ const RECURSOS_DATA: RecursoDetalhe[] = [
     icon: Coins,
     tag: "Transparência",
     norma: "Gestão Financeira",
-    title: "Balancetes & Transparência",
+    title: "Balancete e comprovantes",
     resumo:
       "Contas a pagar unificadas, múltiplos comprovantes bancários anexados e conciliação de extratos OFX.",
     detalheCompleto:
@@ -107,7 +107,7 @@ const RECURSOS_DATA: RecursoDetalhe[] = [
     icon: BellRing,
     tag: "Comunicação",
     norma: "Atendimento Rápido",
-    title: "Chamados & Notificações Push",
+    title: "Chamados com foto e aviso no celular",
     resumo:
       "Abertura de chamados com fotos direto pelo celular e acompanhamento de status em tempo real.",
     detalheCompleto:
@@ -116,22 +116,22 @@ const RECURSOS_DATA: RecursoDetalhe[] = [
       "Notificações instantâneas no celular de todos os responsáveis",
       "Registro com fotos e comentários da equipe técnica",
       "Fila organizada por nível de urgência e departamento",
-      "Redução drástica de mensagens dispersas em WhatsApp",
+      "Menos pedidos perdidos em grupos de WhatsApp",
     ],
-    responsabilidadeTecnica: "Centralização operacional com rastreabilidade total.",
+    responsabilidadeTecnica: "Cada chamado fica registrado com data, foto e responsável.",
   },
   {
     id: "seguranca",
     icon: ShieldCheck,
     tag: "Resguardo Jurídico",
     norma: "Código Civil Art. 1.348",
-    title: "Proteção Cível e Criminal do Síndico",
+    title: "Proteção do síndico",
     resumo:
-      "Blindagem técnica e jurídica para o gestor condominial perante sinistros e responsabilidade de conservação.",
+      "Registro técnico de cada decisão, para o síndico provar que cuidou do prédio.",
     detalheCompleto:
       "O Código Civil responsabiliza o síndico pessoalmente pela omissão na conservação do condomínio. Ao utilizar o SGP Condomínios com o suporte da BSB Engenharia, todas as decisões contam com laudo técnico e plano de manutenção com ART registrada.",
     beneficios: [
-      "Proteção pessoal do patrimônio do síndico em caso de processos",
+      "Provas organizadas para o síndico em caso de processo",
       "Conformidade com a NBR 16280 para controle de reformas em apartamentos",
       "Documentação pericial que impede a perda de cobertura de seguros",
       "Suporte de engenheiros especialistas em Brasília",
@@ -147,15 +147,14 @@ export function RecursosComModal() {
     <section id="recursos" className="py-24 sm:py-32 bg-slate-50 relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Revelar className="text-center max-w-3xl mx-auto space-y-4">
-          <span className="text-xs font-black uppercase tracking-[0.2em] text-[#F0582C]">
-            TECNOLOGIA + ENGENHARIA DE VERDADE
+          <span className="text-base font-semibold text-laranja-texto">
+            O que o aplicativo faz
           </span>
-          <h2 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-            Tudo o que um condomínio profissional precisa, na palma da mão.
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-tinta leading-tight">
+            Manutenção, obras, contas e chamados no mesmo lugar.
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            Clique em qualquer funcionalidade abaixo para entender como o SGP Condomínios
-            e a BSB Engenharia blindam a sua gestão predial.
+          <p className="text-lg text-slate-700 leading-relaxed">
+            Toque em cada item para ver como funciona e o que muda na rotina do síndico.
           </p>
         </Revelar>
 
@@ -194,7 +193,7 @@ export function RecursosComModal() {
                       onClick={() => setSelecionado(item)}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#F0582C] hover:text-[#D44820] transition-colors"
                     >
-                      <span>Ver detalhes no app</span>
+                      <span>Ver como funciona</span>
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </button>
                     <span className="text-[10px] font-bold uppercase text-slate-400">

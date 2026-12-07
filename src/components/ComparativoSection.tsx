@@ -7,29 +7,29 @@ import { Kicker, Botao, linkWhatsApp } from "./shared";
 
 const COMPARATIVO_ITEMS = [
   {
-    criterio: "Plano de Manutenção Preventiva",
+    criterio: "Manutenção preventiva",
     semBsb: "Improviso, manutenções reativas após quebras e sem cronograma técnico.",
-    comBsb: "Norma ABNT NBR 5674 com rotinas periódicas, checklist e alertas no celular.",
+    comBsb: "Rotinas da NBR 5674 com prazo, checklist e aviso no celular.",
   },
   {
-    criterio: "Contratação de Obras & Compras",
+    criterio: "Obras e compras",
     semBsb: "Orçamentos soltos no WhatsApp, risco de questionamento no conselho fiscal.",
-    comBsb: "Governança obrigatória com 3 cotações comparadas lado a lado.",
+    comBsb: "Três orçamentos comparados lado a lado antes de aprovar.",
   },
   {
-    criterio: "Laudos e Relatórios Técnicos",
+    criterio: "Laudos",
     semBsb: "Sem validade jurídica, sem ART do CREA e fotos desorganizadas.",
     comBsb: "Laudo fotográfico antes e depois com emissão de ART assinada por engenheiro.",
   },
   {
-    criterio: "Prestação de Contas & Finanças",
+    criterio: "Prestação de contas",
     semBsb: "Comprovantes perdidos, notas fiscais físicas e conciliação demorada.",
-    comBsb: "Balancetes digitais, múltiplos anexos e conciliação bancária em 1 clique.",
+    comBsb: "Balancete digital, comprovantes anexados e extrato conferido no sistema.",
   },
   {
-    criterio: "Segurança Jurídica do Síndico",
+    criterio: "Segurança do síndico",
     semBsb: "Risco de responsabilização civil e criminal por omissão predial.",
-    comBsb: "Blindagem jurídica plena com respaldo de empresa de engenharia credenciada.",
+    comBsb: "Histórico técnico de cada decisão, com o respaldo de uma empresa de engenharia registrada no CREA-DF.",
   },
 ];
 
@@ -38,12 +38,12 @@ export function ComparativoSection() {
     <section className="py-24 sm:py-32 bg-white relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Revelar className="text-center max-w-3xl mx-auto space-y-4">
-          <Kicker>Transparência & Governança</Kicker>
-          <h2 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-            Por que condomínios exigentes escolhem a BSB Engenharia?
+          <Kicker>Antes e depois do SGP</Kicker>
+          <h2 className="text-3xl sm:text-5xl font-extrabold text-tinta leading-tight">
+            O que muda quando o condomínio tem engenharia
           </h2>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            Veja a diferença entre a gestão condominial amadora e o padrão de engenharia profissional.
+            A diferença entre resolver no improviso e seguir um plano com acompanhamento técnico.
           </p>
         </Revelar>
 
@@ -56,8 +56,8 @@ export function ComparativoSection() {
                   <AlertTriangle className="h-5 w-5" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-900">Gestão Convencional</h3>
-                  <p className="text-xs text-slate-500">Planilhas, improviso e risco civil</p>
+                  <h3 className="text-lg font-bold text-slate-900">Sem acompanhamento</h3>
+                  <p className="text-xs text-slate-500">Planilhas e improviso</p>
                 </div>
               </div>
 
@@ -77,7 +77,7 @@ export function ComparativoSection() {
             {/* Coluna 2: Padrão BSB Engenharia */}
             <div className="p-8 sm:p-12 bg-gradient-to-br from-orange-50/60 via-white to-orange-50/20 relative">
               <div className="absolute top-6 right-6 rounded-full bg-[#F0582C] px-3 py-1 text-[10px] font-black uppercase text-white shadow-sm">
-                Padrão Recomendado
+                Com o SGP
               </div>
 
               <div className="flex items-center gap-3 mb-6">
@@ -85,8 +85,8 @@ export function ComparativoSection() {
                   <ShieldCheck className="h-5 w-5" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-slate-900">Com SGP Condomínios & BSB</h3>
-                  <p className="text-xs text-[#F0582C] font-semibold">Normas ABNT, ART e Governança</p>
+                  <h3 className="text-lg font-bold text-slate-900">Com o SGP e a BSB Engenharia</h3>
+                  <p className="text-xs text-[#F0582C] font-semibold">Normas ABNT, ART e orçamentos comparados</p>
                 </div>
               </div>
 
@@ -105,15 +105,15 @@ export function ComparativoSection() {
           </div>
 
           {/* Bottom Banner */}
-          <div className="bg-slate-900 p-6 sm:p-8 text-white flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="bg-obra p-6 sm:p-8 text-white flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
-              <h4 className="text-base font-bold">Quer blindar a gestão do seu condomínio em Brasília?</h4>
+              <h4 className="text-base font-bold">Quer levar o SGP para o seu condomínio?</h4>
               <p className="text-xs text-slate-400 mt-0.5">
-                Converse diretamente com nossos engenheiros especialistas pelo WhatsApp.
+                Fale com a equipe da BSB pelo WhatsApp.
               </p>
             </div>
             <Botao href={linkWhatsApp("comparativo")} variante="laranja" className="shrink-0 !text-xs !py-3">
-              Falar com Engenheiro no WhatsApp
+              Falar no WhatsApp
             </Botao>
           </div>
         </Revelar>

@@ -25,25 +25,23 @@ export function FaixaChamada() {
             />
 
             <div className="relative z-10 max-w-2xl space-y-3">
-              <span className="text-xs font-black uppercase tracking-[0.2em] text-orange-200">
-                Segurança para o seu patrimônio
-              </span>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight">
-                Pronto para colocar a engenharia do seu condomínio em ordem?
+
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                Quer o SGP no seu condomínio?
               </h2>
-              <p className="text-base text-orange-100 leading-relaxed">
-                Baixe o aplicativo oficial agora mesmo ou converse com nossa equipe de engenharia
-                para implementar o plano de manutenção NBR 5674 no seu edifício.
+              <p className="text-lg text-white/90 leading-relaxed">
+                Baixe o aplicativo ou fale com a equipe da BSB. A gente cadastra o prédio, monta o plano
+                de manutenção e libera o acesso para o síndico e o conselho.
               </p>
             </div>
 
             <div className="relative z-10 flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
               <Botao href={linkWhatsApp("banner-chamada")} variante="branco" bloco="celular">
                 <MessageCircle className="h-4 w-4 text-[#F0582C]" />
-                Falar com Engenheiro no WhatsApp
+                Falar no WhatsApp
               </Botao>
-              <Botao href="#download" variante="escuro" bloco="celular">
-                Baixar Aplicativo nas Lojas
+              <Botao href="/#download" variante="escuro" bloco="celular">
+                Baixar o aplicativo
                 <ArrowUpRight className="h-4 w-4" />
               </Botao>
             </div>

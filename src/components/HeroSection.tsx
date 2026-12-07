@@ -1,8 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import React, { useState } from "react";
 import { motion } from "motion/react";
-import { Sparkles, CheckCircle2, QrCode, Play, ShieldCheck, ArrowDown } from "lucide-react";
+import { CheckCircle2, Play, ArrowDown, GraduationCap } from "lucide-react";
 import { TituloPalavras, Faixa, Revelar } from "./animacoes";
 import { PhoneMockupLight } from "./PhoneMockupLight";
 import { StoreBadges } from "./StoreBadges";
@@ -10,12 +11,12 @@ import { VideoModal } from "./VideoModal";
 import { Botao, LINK_APP_STORE, LINK_GOOGLE_PLAY, linkWhatsApp } from "./shared";
 
 const NORMAS_FAIXA = [
-  "ABNT NBR 5674 • Manutenção Predial",
-  "ABNT NBR 16280 • Reformas em Edificações",
-  "ART Oficial • CREA-DF Homologado",
-  "Governança Rígida • 3 Cotações Comparadas",
-  "Balancete Digital • Transparência Fiscal",
-  "Brasília & Distrito Federal",
+  "NBR 5674: manutenção predial",
+  "NBR 16280: reformas nas unidades",
+  "NBR 16747: inspeção predial",
+  "Laudos com ART no CREA-DF",
+  "Três orçamentos por contratação",
+  "Prestação de contas no celular",
 ];
 
 export function HeroSection() {
@@ -36,39 +37,38 @@ export function HeroSection() {
             <div className="lg:col-span-7 text-center lg:text-left space-y-5">
               {/* Badge Launch */}
               <Revelar>
-                <div className="inline-flex items-center gap-2 rounded-full border border-orange-300/80 bg-orange-100/70 px-3.5 py-1.5 text-xs font-black tracking-wide text-[#F0582C] shadow-2xs backdrop-blur-md">
+                <div className="inline-flex items-center gap-2 rounded-full border border-orange-300/80 bg-orange-100/70 px-3.5 py-1.5 text-sm font-bold text-laranja-texto shadow-2xs backdrop-blur-md">
                   <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F0582C] opacity-75" />
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-[#F0582C]" />
                   </span>
-                  <span>NOVO APLICATIVO OFICIAL • SGP CONDOMÍNIOS</span>
+                  <span>SGP Condomínios: aplicativo da BSB Engenharia</span>
                 </div>
               </Revelar>
 
               {/* Kinetic Animated Headline */}
               <TituloPalavras
-                texto="A engenharia e a gestão do seu condomínio"
-                destaque="na palma da mão."
-                className="text-4xl sm:text-5xl lg:text-[54px] font-black tracking-tight text-slate-900 leading-[1.08]"
+                texto="O seu condomínio em dia,"
+                destaque="com engenheiro ao lado."
+                className="text-4xl sm:text-5xl lg:text-[52px] font-extrabold text-tinta leading-[1.08]"
               />
 
               {/* Subheadline */}
               <Revelar atraso={0.15}>
-                <p className="max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed mx-auto lg:mx-0">
-                  O <strong>SGP (Sistema de Gestão Patrimonial)</strong> é o aplicativo da{" "}
-                  <strong>BSB Engenharia Condominial</strong> para o seu condomínio.
-                  Acompanhe manutenções obrigatórias pela <strong>NBR 5674</strong>,
-                  aprove orçamentos com governança de 3 cotações, acesse laudos com ART
-                  e consulte a prestação de contas do seu condomínio em tempo real.
+                <p className="max-w-2xl text-lg sm:text-xl text-slate-700 leading-relaxed mx-auto lg:mx-0">
+                  O <strong>SGP (Sistema de Gestão Patrimonial)</strong> mostra no celular as manutenções
+                  obrigatórias do prédio, os orçamentos de cada obra, os laudos com ART e a prestação de contas.
+                  Quem montou o sistema foram os engenheiros da <strong>BSB Engenharia Condominial</strong>,
+                  que acompanham o seu condomínio de perto.
                 </p>
               </Revelar>
 
               {/* Direct Indicators */}
               <Revelar atraso={0.25}>
-                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-1 text-xs font-bold text-slate-700">
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-1 text-base font-semibold text-slate-700">
                   <div className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                    <span>Norma NBR 5674</span>
+                    <span>Manutenção pela NBR 5674</span>
                   </div>
                   <div className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-4 w-4 text-emerald-600" />
@@ -76,9 +76,20 @@ export function HeroSection() {
                   </div>
                   <div className="flex items-center gap-1.5">
                     <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                    <span>3 Cotações Obrigatórias</span>
+                    <span>Três orçamentos por obra</span>
                   </div>
                 </div>
+              </Revelar>
+
+              <Revelar atraso={0.3}>
+                <Link
+
+                  href="/#cursos"
+                  className="inline-flex items-center gap-2 text-base font-semibold text-obra underline decoration-laranja decoration-2 underline-offset-4 hover:text-laranja-texto"
+                >
+                  <GraduationCap className="h-5 w-5 text-laranja" aria-hidden />
+                  Conheça os cursos do Eng. Diógenes Suhett
+                </Link>
               </Revelar>
 
               {/* Store Badges and Mobile Shortcut to Video */}
@@ -93,7 +104,7 @@ export function HeroSection() {
                       className="inline-flex items-center gap-2 rounded-full border-2 border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-800 shadow-xs hover:border-[#F0582C] hover:text-[#F0582C] transition-all"
                     >
                       <Play className="h-3.5 w-3.5 fill-[#F0582C] text-[#F0582C]" />
-                      <span>Ver Demonstração</span>
+                      <span>Ver o vídeo</span>
                       <ArrowDown className="h-3.5 w-3.5 text-slate-400" />
                     </a>
                   </div>

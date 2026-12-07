@@ -9,7 +9,7 @@ export const LINK_APP_STORE = "https://apps.apple.com/br/app/sgp-condominios/id6
 export const LINK_GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=br.com.bsbengenhariacondominial.sgp";
 export const LINK_ADMIN = "https://bsbengenhariacondominial.com.br";
 export const LINK_SITE_INSTITUCIONAL = "https://bsbengenhariacondominial.com";
-export const LINK_CURSO_SINDICO = "https://sindicoprofissionaloficial.com.br/sindico-profissional-2/";
+export const LINK_CURSO_SINDICO = "/#cursos";
 export const WHATSAPP_NUMERO = "5561996989009";
 
 export const linkWhatsApp = (origem = "landing") =>
@@ -57,8 +57,8 @@ export const Kicker = ({
   claro?: boolean;
 }) => (
   <span
-    className={`inline-flex items-center gap-2.5 text-[11px] font-extrabold uppercase tracking-[0.18em] sm:text-xs ${
-      claro ? "text-orange-300" : "text-[#F0582C]"
+    className={`inline-flex items-center gap-2.5 text-base font-semibold ${
+      claro ? "text-orange-300" : "text-laranja-texto"
     }`}
   >
     <motion.span
@@ -103,7 +103,7 @@ export function Botao({
   bloco?: boolean | "celular";
   onClick?: () => void;
 }) {
-  const classes = `relative inline-flex min-h-[50px] items-center justify-center gap-2.5 overflow-hidden rounded-2xl px-6 py-3 text-center text-sm font-bold leading-tight transition-all ${
+  const classes = `relative inline-flex min-h-[50px] items-center justify-center gap-2.5 overflow-hidden rounded-xl px-6 py-3 text-center text-base font-bold leading-tight transition-all ${
     ESTILO_BOTAO[variante]
   } ${bloco === true ? "w-full" : bloco === "celular" ? "w-full sm:w-auto" : ""} ${className}`;
 

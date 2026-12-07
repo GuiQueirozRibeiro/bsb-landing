@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Menu, X, Shield, Phone } from "lucide-react";
@@ -8,11 +9,11 @@ import { EASE } from "./animacoes";
 import { LINK_ADMIN, Botao, linkWhatsApp } from "./shared";
 
 const NAV_LINKS = [
-  { label: "Recursos do App", href: "#recursos" },
-  { label: "NBR 5674 & Laudos", href: "#normas" },
-  { label: "Comparativo", href: "#comparativo" },
-  { label: "A Empresa & Diógenes", href: "#sobre" },
-  { label: "Dúvidas Frequentes", href: "#faq" },
+  { label: "O aplicativo", href: "/#recursos" },
+  { label: "Normas e laudos", href: "/#normas" },
+  { label: "Quem somos", href: "/#sobre" },
+  { label: "Cursos", href: "/#cursos" },
+  { label: "Dúvidas", href: "/#faq" },
 ];
 
 export function Navbar() {
@@ -39,7 +40,8 @@ export function Navbar() {
     >
       <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Large Crisp Logo */}
-        <a href="#" className="flex items-center gap-3 group">
+        <Link
+ href="/" className="flex items-center gap-3 group">
           <div className="relative h-14 w-48 sm:h-16 sm:w-60 transition-transform group-hover:scale-[1.02]">
             <Image
               src="/brand/logo.png"
@@ -49,10 +51,10 @@ export function Navbar() {
               priority
             />
           </div>
-        </a>
+        </Link>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-8 text-[14px] font-bold text-slate-700">
+        <nav className="hidden lg:flex items-center gap-8 text-base font-semibold text-slate-700">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -73,11 +75,11 @@ export function Navbar() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-2xl border-2 border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-800 shadow-2xs hover:border-slate-800 hover:bg-slate-50 transition-all"
           >
-            Portal do Síndico
+            Portal do síndico
             <ArrowUpRight className="h-3.5 w-3.5 text-slate-500" />
           </a>
-          <Botao href="#download" variante="laranja" className="!min-h-[44px] !text-xs !px-5">
-            Baixar o App
+          <Botao href="/#download" variante="laranja" className="!min-h-[44px] !text-xs !px-5">
+            Baixar o app
           </Botao>
         </div>
 
@@ -120,10 +122,10 @@ export function Navbar() {
                   rel="noopener noreferrer"
                   className="w-full text-center rounded-2xl border-2 border-slate-300 py-3 text-sm font-bold text-slate-800"
                 >
-                  Acessar Portal do Síndico
+                  Acessar Portal do síndico
                 </a>
-                <Botao href="#download" onClick={() => setAberto(false)} variante="laranja" bloco>
-                  Baixar o Aplicativo
+                <Botao href="/#download" onClick={() => setAberto(false)} variante="laranja" bloco>
+                  Baixar o aplicativo
                 </Botao>
               </div>
             </div>

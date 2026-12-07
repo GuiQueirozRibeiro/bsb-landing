@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import React from "react";
 import Image from "next/image";
 import { StoreBadges } from "./StoreBadges";
@@ -10,9 +11,9 @@ export function Footer() {
   const currentYear = 2026;
 
   return (
-    <footer className="bg-slate-950 text-white pt-20 pb-12 border-t border-slate-800">
+    <footer className="bg-obra-fundo text-white pt-20 pb-12 border-t border-slate-800">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-slate-800/80">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-obra-linha">
           {/* Brand Info */}
           <div className="lg:col-span-5 space-y-6">
             {/* Logo em cartão claro: as letras escuras somem no fundo do rodapé */}
@@ -27,9 +28,8 @@ export function Footer() {
               </div>
             </div>
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
-              Engenharia diagnóstica, laudos periciais e gestão predial preventiva
-              em estrita conformidade com as normas ABNT. Resguardo legal e segurança
-              para síndicos, conselheiros e condôminos em Brasília.
+              Vistorias, laudos, fiscalização de obras e manutenção predial pelas normas
+              da ABNT, para síndicos, conselheiros e moradores do Distrito Federal.
             </p>
             <div className="pt-1">
               <StoreBadges />
@@ -41,24 +41,34 @@ export function Footer() {
             <h4 className="font-bold text-white text-base">Plataforma</h4>
             <ul className="space-y-3 text-slate-400 font-medium">
               <li>
-                <a href="#recursos" className="hover:text-orange-400 transition-colors">
-                  Recursos do Aplicativo
-                </a>
+                <Link
+ href="/#recursos" className="hover:text-orange-400 transition-colors">
+                  O aplicativo
+                </Link>
               </li>
               <li>
-                <a href="#normas" className="hover:text-orange-400 transition-colors">
-                  Manutenção NBR 5674
-                </a>
+                <Link
+ href="/#normas" className="hover:text-orange-400 transition-colors">
+                  Normas e laudos
+                </Link>
               </li>
               <li>
-                <a href="#comparativo" className="hover:text-orange-400 transition-colors">
-                  Comparativo de Governança
-                </a>
+                <Link
+ href="/#comparativo" className="hover:text-orange-400 transition-colors">
+                  Antes e depois do SGP
+                </Link>
               </li>
               <li>
-                <a href="#faq" className="hover:text-orange-400 transition-colors">
-                  Perguntas Frequentes
-                </a>
+                <Link
+ href="/#cursos" className="hover:text-orange-400 transition-colors">
+                  Cursos
+                </Link>
+              </li>
+              <li>
+                <Link
+ href="/#faq" className="hover:text-orange-400 transition-colors">
+                  Dúvidas
+                </Link>
               </li>
               <li>
                 <a
@@ -67,13 +77,13 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-orange-400 hover:text-orange-300 font-bold flex items-center gap-1"
                 >
-                  Portal do Síndico / Gestão →
+                  Portal do síndico
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Contact & Location */}
+          {/* Contato e endereco */}
           <div className="lg:col-span-4 space-y-4 text-sm text-slate-400">
             <h4 className="font-bold text-white text-base">BSB Engenharia Condominial</h4>
             <div className="space-y-3">
@@ -93,12 +103,12 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors"
                 >
-                  Atendimento via WhatsApp Comercial
+                  Atendimento pelo WhatsApp
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
                 <ShieldCheck className="h-4 w-4 text-emerald-400 shrink-0" />
-                <span>Empresa Homologada no CREA-DF</span>
+                <span>Empresa registrada no CREA-DF</span>
               </p>
             </div>
           </div>
@@ -110,13 +120,10 @@ export function Footer() {
             © {currentYear} BSB Engenharia Condominial. Todos os direitos reservados.
           </p>
           <div className="flex items-center gap-4">
-            <a href="#" className="hover:text-slate-400">
-              Termos de Uso
-            </a>
-            <span>•</span>
-            <a href="/privacidade" className="hover:text-slate-400">
-              Política de Privacidade
-            </a>
+            <Link
+ href="/privacidade" className="hover:text-slate-400">
+              Política de privacidade
+            </Link>
           </div>
         </div>
       </div>

@@ -1,10 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Archivo, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
+// Archivo nos titulos (letreiro de obra, largo e firme); Source Sans 3 no texto
+// corrido, que le bem em tamanho grande para o publico de 40 a 70 anos.
+const archivo = Archivo({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-archivo",
+  display: "swap",
+  axes: ["wdth"],
+});
+
+const sourceSans = Source_Sans_3({
+  subsets: ["latin"],
+  variable: "--font-source-sans",
   display: "swap",
 });
 
@@ -12,7 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://bsbengenhariacondominial.com.br"),
   title: "SGP Condomínios",
   description:
-    "SGP (Sistema de Gestão Patrimonial) é o aplicativo da BSB Engenharia Condominial para síndicos, gestores e moradores. Manutenção preventiva sob a NBR 5674, laudos com ART no CREA-DF, governança com 3 cotações e transparência financeira.",
+    "SGP (Sistema de Gestão Patrimonial) é o aplicativo da BSB Engenharia Condominial para síndicos, gestores e moradores. Manutenção pela NBR 5674, laudos com ART, três orçamentos por contratação, prestação de contas e os cursos do Eng. Diógenes Suhett.",
   openGraph: {
     title: "SGP Condomínios: Sistema de Gestão Patrimonial",
     description:
@@ -53,8 +62,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={`scroll-smooth ${inter.variable}`}>
-      <body className="font-sans antialiased bg-white text-slate-900">
+    <html lang="pt-BR" className={`scroll-smooth ${archivo.variable} ${sourceSans.variable}`}>
+      <body className="font-sans antialiased bg-white text-tinta">
         {children}
       </body>
     </html>

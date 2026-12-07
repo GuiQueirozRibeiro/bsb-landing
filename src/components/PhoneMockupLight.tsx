@@ -316,7 +316,7 @@ export function PhoneMockupLight({ onVideoOpen }: PhoneMockupLightProps) {
                   <div className="mt-3 rounded-full bg-slate-950/85 px-3 py-1 shadow-lg border border-white/20 backdrop-blur-md transition-transform duration-300 group-hover:scale-105">
                     <span className="text-[10px] sm:text-[11px] font-black tracking-wide text-white flex items-center gap-1.5">
                       <Sparkles className="h-3 w-3 text-amber-300" />
-                      Assistir Vídeo (45s)
+                      Assistir ao vídeo
                     </span>
                   </div>
                 </button>
