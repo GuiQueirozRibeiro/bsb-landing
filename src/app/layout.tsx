@@ -18,7 +18,7 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bsbengenhariacondominial.com.br"),
+  metadataBase: new URL("https://bsb-landing-rosy.vercel.app"),
   title: "SGP Condomínios",
   description:
     "SGP (Sistema de Gestão Patrimonial) é o aplicativo da BSB Engenharia Condominial para síndicos, gestores e moradores. Manutenção pela NBR 5674, laudos com ART, três orçamentos por contratação, prestação de contas e os cursos do Eng. Diógenes Suhett.",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "SGP Condomínios: Sistema de Gestão Patrimonial",
     description:
       "Aplicativo oficial da BSB Engenharia Condominial. Manutenção NBR 5674, governança e laudos técnicos com ART.",
-    url: "https://bsbengenhariacondominial.com.br",
+    url: "https://bsb-landing-rosy.vercel.app",
     siteName: "BSB Engenharia Condominial",
     locale: "pt_BR",
     type: "website",
